@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TH Larraguibel | Transportes de frutas de exportación</title>
+  <meta name="description" content="TH Larraguibel: transportes de frutas de exportación. Estamos preparando nuestro nuevo sitio web.">
+  <meta name="theme-color" content="#0b2740">
+  <link rel="canonical" href="https://thlarraguibel.cl/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <style>
+    @font-face { font-family: 'Zilla Slab'; font-weight: 700; font-display: swap; src: url(assets/zilla-slab-700.woff2) format('woff2'); }
+    @font-face { font-family: 'Barlow'; font-weight: 400; font-display: swap; src: url(assets/barlow-400.woff2) format('woff2'); }
+    @font-face { font-family: 'Barlow'; font-weight: 600; font-display: swap; src: url(assets/barlow-600.woff2) format('woff2'); }
+    :root { --azul: #123a5c; --azul-hondo: #0b2740; --blanco: #f7f9fa; --marco: 14px; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: var(--azul-hondo); color: var(--azul-hondo); font: 400 1.0625rem/1.55 'Barlow', Arial, sans-serif; }
+    main { flex: 1; display: flex; align-items: center; justify-content: center; padding: clamp(16px, 4vw, 56px); }
+
+    /* Costado de un contenedor refrigerado: marco, esquineros y plancha acanalada */
+    .contenedor { position: relative; width: 100%; max-width: 1060px; border: var(--marco) solid #dfe5e9; box-shadow: 0 28px 60px rgba(0,0,0,.4);
+      background: repeating-linear-gradient(90deg, #fbfcfd 0 26px, #e9eef1 26px 30px, #f3f6f8 30px 52px, #ffffff 52px 56px); }
+    .esquina { position: absolute; width: 30px; height: 30px; background: #aeb9c1; }
+    .esquina::after { content: ''; position: absolute; inset: 9px 6px; border-radius: 6px; background: var(--azul-hondo); }
+    .e1, .e2 { top: calc(var(--marco) * -1); } .e3, .e4 { bottom: calc(var(--marco) * -1); }
+    .e1, .e3 { left: calc(var(--marco) * -1); } .e2, .e4 { right: calc(var(--marco) * -1); }
+
+    .pintura { padding: clamp(36px, 6vw, 72px) clamp(20px, 5vw, 64px) clamp(28px, 4vw, 48px); }
+    .marca { display: flex; align-items: center; gap: clamp(12px, 2vw, 24px); margin: 0; font: 700 clamp(2.1rem, 7.6vw, 5.4rem)/1 'Zilla Slab', Rockwell, Georgia, serif; letter-spacing: -.02em; color: var(--azul); }
+    .marca svg { flex: none; width: .8em; height: .8em; fill: currentColor; }
+    .rubro { margin: 16px 0 0; font-weight: 600; font-size: clamp(1.1rem, 2.4vw, 1.5rem); line-height: 1.35; color: var(--azul); }
+    .aviso { max-width: 56ch; margin: 28px 0 0; }
+
+    .datos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: #46657f; color: var(--blanco); }
+    .dato { padding: 22px clamp(16px, 2vw, 24px); background: var(--azul); }
+    .dato h2 { margin: 0 0 4px; font: 400 .95rem/1.4 'Barlow', Arial, sans-serif; color: #c9d9e6; }
+    .dato p { margin: 0; font-weight: 600; font-size: 1.15rem; line-height: 1.35; overflow-wrap: anywhere; }
+    .dato a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+    a:focus-visible { outline: 3px solid #ffd257; outline-offset: 3px; }
+
+    footer { padding: 0 20px 24px; text-align: center; font-size: .9rem; color: #b9c9d6; }
+    footer a { color: inherit; }
+    @media (max-width: 1000px) { .datos { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) {
+      :root { --marco: 10px; }
+      .datos { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="contenedor">
+      <span class="esquina e1"></span><span class="esquina e2"></span><span class="esquina e3"></span><span class="esquina e4"></span>
+      <div class="pintura">
+        <h1 class="marca"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 3l6.8 21h22L43 37l6.8 21L32 45 14.2 58 21 37 3.2 24h22z"/></svg><span>TH Larraguibel</span></h1>
+        <p class="rubro">Transportes de frutas de exportación</p>
+        <p class="aviso">Estamos preparando nuestro nuevo sitio web. Mientras tanto, puede contactarnos directamente.</p>
+      </div>
+      <div class="datos">
+        <div class="dato"><h2>Teléfono</h2><p><a href="tel:+56512498559">51 2 498559</a></p></div>
+        <div class="dato"><h2>WhatsApp</h2><p><a href="https://wa.me/56966697598">+56 9 6669 7598</a></p></div>
+        <div class="dato"><h2>Correo</h2><p><a href="mailto:th@thlarraguibel.cl">th@thlarraguibel.cl</a></p></div>
+        <div class="dato"><h2>Dirección</h2><p>Pan de Azúcar 962, Coquimbo</p></div>
+      </div>
+    </div>
+  </main>
+  <footer>&copy; 2026 TH Larraguibel · Desarrollo y Soporte <a href="https://www.vyasa.cl">Vyasa SpA</a> - Hosting SomosWeb</footer>
+</body>
+</html>
